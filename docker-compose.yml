@@ -3,5 +3,6 @@ services:
     image: tsukinax/my-web-app:latest
     pull_policy: always
     ports:
+    
       - "8080:80"
     restart: unless-stopped
